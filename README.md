@@ -12,6 +12,8 @@
 
 它的目的是避免將顏色相關的擴充功能直接加在全域的 `UIColor` 上，讓顏色處理集中在 `WWColor` 型別中，使用起來更明確、也更容易維護。
 
+<img height="720" alt="Example" src="https://github.com/user-attachments/assets/17d261f2-3b26-4aa7-978e-c1877dd80c17" />
+
 ---
 
 ## 功能特色

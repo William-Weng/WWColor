@@ -12,6 +12,8 @@
 
 It keeps color-related extensions within the `WWColor` type instead of polluting the global `UIColor` API, making color handling more explicit and easier to maintain.
 
+<img height="720" alt="Example" src="https://github.com/user-attachments/assets/17d261f2-3b26-4aa7-978e-c1877dd80c17" />
+
 ---
 
 ## Features
