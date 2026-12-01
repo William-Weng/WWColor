@@ -123,9 +123,7 @@ extension WWColor {
         return String(format: "#%02lX%02lX%02lX%02lX", red, green, blue, alpha)
     }
     
-    /// 取得反相色
-    ///
-    /// 白色會變黑色；完全透明會回傳黑色
+    /// 取得反相色 (透明度不變)
     func invertedColor() -> UIColor? {
 
         guard let rgba = RGBA() else { return nil }
