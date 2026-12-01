@@ -71,6 +71,7 @@ dependencies: [
 | `init(hexString:)` | 以 Hex 字串建立顏色 |
 | `init(rgb:)` | 以 RGB Hex 字串建立顏色 |
 | `init(rgba:)` | 以 RGBA Hex 字串建立顏色 |
+| `init(color:)` | 以 UIColor 建立顏色，並保留透明度 |
 | `hex` | 取得 Hex 字串 |
 | `rgba` | 取得 RGBA 資訊 |
 | `hsb` | 取得 HSB 資訊 |

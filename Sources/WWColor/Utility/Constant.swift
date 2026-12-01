@@ -5,7 +5,7 @@
 //  Created by William.Weng on 2026/11/30.
 //
 
-import Foundation
+import UIKit
 
 /// [色彩空間](https://www.tellustek.com/color-model-01-hex-rgb-hsb-hsl/)
 ///
@@ -32,6 +32,11 @@ public enum WWColorError: Error {
     ///   - supportedCounts: 支援的 Hex 位數
     case unsupportedHexFormat(hexString: String, supportedCounts: [Int])
 
+    /// 不支援的色彩空間，無法取得 RGBA（例如 Pattern 顏色）
+    ///
+    /// - Parameter description: 來源顏色的描述文字
+    case unsupportedColorSpace(description: String)
+    
     /// Hex 字串包含無效字元
     ///
     /// - Parameter hexString: 原始輸入字串

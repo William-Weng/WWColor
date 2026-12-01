@@ -7,7 +7,8 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		814C5B8430BD7E3C00E1954A /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 814C5B8330BD7E3C00E1954A /* WWColor */; };
+		813A09BF30BE5A86005099A9 /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 813A09BE30BE5A86005099A9 /* WWColor */; };
+		813A09C230BE5E09005099A9 /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 813A09C130BE5E09005099A9 /* WWColor */; };
 		81907A4D30BD638300108A50 /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 81907A4C30BD638300108A50 /* WWColor */; };
 /* End PBXBuildFile section */
 
@@ -40,7 +41,8 @@
 		812A749E307F5FC800287876 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
-				814C5B8430BD7E3C00E1954A /* WWColor in Frameworks */,
+				813A09C230BE5E09005099A9 /* WWColor in Frameworks */,
+				813A09BF30BE5A86005099A9 /* WWColor in Frameworks */,
 				81907A4D30BD638300108A50 /* WWColor in Frameworks */,
 			);
 		};
@@ -82,7 +84,8 @@
 			name = Example;
 			packageProductDependencies = (
 				81907A4C30BD638300108A50 /* WWColor */,
-				814C5B8330BD7E3C00E1954A /* WWColor */,
+				813A09BE30BE5A86005099A9 /* WWColor */,
+				813A09C130BE5E09005099A9 /* WWColor */,
 			);
 			productName = Example;
 			productReference = 812A74A1307F5FC800287876 /* Example.app */;
@@ -96,7 +99,7 @@
 			attributes = {
 				BuildIndependentTargetsInParallel = 1;
 				LastSwiftUpdateCheck = 2710;
-				LastUpgradeCheck = 2710;
+				LastUpgradeCheck = 2720;
 				TargetAttributes = {
 					812A74A0307F5FC800287876 = {
 						CreatedOnToolsVersion = 27.1;
@@ -113,7 +116,7 @@
 			mainGroup = 812A7498307F5FC800287876;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				814C5B8230BD7E3C00E1954A /* XCRemoteSwiftPackageReference "WWColor" */,
+				813A09C030BE5E09005099A9 /* XCRemoteSwiftPackageReference "WWColor" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 812A74A2307F5FC800287876 /* Products */;
@@ -275,6 +278,7 @@
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 			};
@@ -332,6 +336,7 @@
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_COMPILATION_MODE = wholemodule;
 				VALIDATE_PRODUCT = YES;
 			};
@@ -359,20 +364,24 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		814C5B8230BD7E3C00E1954A /* XCRemoteSwiftPackageReference "WWColor" */ = {
+		813A09C030BE5E09005099A9 /* XCRemoteSwiftPackageReference "WWColor" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/William-Weng/WWColor";
 			requirement = {
 				kind = upToNextMinorVersion;
-				minimumVersion = 1.0.0;
+				minimumVersion = 1.0.1;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
-		814C5B8330BD7E3C00E1954A /* WWColor */ = {
+		813A09BE30BE5A86005099A9 /* WWColor */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 814C5B8230BD7E3C00E1954A /* XCRemoteSwiftPackageReference "WWColor" */;
+			productName = WWColor;
+		};
+		813A09C130BE5E09005099A9 /* WWColor */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 813A09C030BE5E09005099A9 /* XCRemoteSwiftPackageReference "WWColor" */;
 			productName = WWColor;
 		};
 		81907A4C30BD638300108A50 /* WWColor */ = {

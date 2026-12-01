@@ -71,6 +71,7 @@ dependencies: [
 | `init(hexString:)` | Creates a color from a Hex string |
 | `init(rgb:)` | Creates a color from an RGB Hex string |
 | `init(rgba:)` | Creates a color from an RGBA Hex string |
+| `init(color:)` | Creates a color from a UIColor, preserving its alpha |
 | `hex` | Gets the Hex string |
 | `rgba` | Gets the RGBA information |
 | `hsb` | Gets the HSB information |

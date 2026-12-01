@@ -33,7 +33,7 @@ public extension WWColor {
 
 // MARK: - WWColor (Initializers)
 public extension WWColor {
-
+    
     /// WWColor(red: 255, green: 255, blue: 255, alpha: 255)
     ///
     /// - Parameters:
@@ -142,6 +142,21 @@ public extension WWColor {
         case 4, 8: self.init(rgbaHex: hex)
         default: throw WWColorError.unsupportedHexFormat(hexString: rgba, supportedCounts: [4, 8])
         }
+    }
+    
+    /// 以 `UIColor` 建立 `WWColor`，保留原本的透明度
+    ///
+    /// - Parameter color: 來源顏色
+    /// - Throws: `WWColorError.unsupportedColorSpace(color:)`，例如 Pattern 顏色無法取得 RGBA
+    convenience init(color: UIColor) throws {
+
+        var red: CGFloat = 0
+        var green: CGFloat = 0
+        var blue: CGFloat = 0
+        var alpha: CGFloat = 0
+        
+        guard color.getRed(&red, green: &green, blue: &blue, alpha: &alpha) else { throw WWColorError.unsupportedColorSpace(description: color.description) }
+        self.init(red: red, green: green, blue: blue, alpha: alpha)
     }
 }
 
