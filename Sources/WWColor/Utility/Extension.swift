@@ -129,9 +129,7 @@ extension WWColor {
     func invertedColor() -> UIColor? {
 
         guard let rgba = RGBA() else { return nil }
-        guard rgba.alpha > 0 else { return .init(red: 0, green: 0, blue: 0, alpha: 0) }
-
-        return .init(red: 1.0 - rgba.red, green: 1.0 - rgba.green, blue: 1.0 - rgba.blue, alpha: 1.0 - rgba.alpha)
+        return .init(red: 1.0 - rgba.red, green: 1.0 - rgba.green, blue: 1.0 - rgba.blue, alpha: rgba.alpha)
     }
     
     /// 取得相對亮度，範圍為 0.0 ~ 1.0

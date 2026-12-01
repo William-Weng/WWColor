@@ -8,7 +8,8 @@
 
 /* Begin PBXBuildFile section */
 		813A09BF30BE5A86005099A9 /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 813A09BE30BE5A86005099A9 /* WWColor */; };
-		813A09C230BE5E09005099A9 /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 813A09C130BE5E09005099A9 /* WWColor */; };
+		813A09C530BE6046005099A9 /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 813A09C430BE6046005099A9 /* WWColor */; };
+		813A09C830BE6154005099A9 /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 813A09C730BE6154005099A9 /* WWColor */; };
 		81907A4D30BD638300108A50 /* WWColor in Frameworks */ = {isa = PBXBuildFile; productRef = 81907A4C30BD638300108A50 /* WWColor */; };
 /* End PBXBuildFile section */
 
@@ -41,7 +42,8 @@
 		812A749E307F5FC800287876 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			files = (
-				813A09C230BE5E09005099A9 /* WWColor in Frameworks */,
+				813A09C830BE6154005099A9 /* WWColor in Frameworks */,
+				813A09C530BE6046005099A9 /* WWColor in Frameworks */,
 				813A09BF30BE5A86005099A9 /* WWColor in Frameworks */,
 				81907A4D30BD638300108A50 /* WWColor in Frameworks */,
 			);
@@ -85,7 +87,8 @@
 			packageProductDependencies = (
 				81907A4C30BD638300108A50 /* WWColor */,
 				813A09BE30BE5A86005099A9 /* WWColor */,
-				813A09C130BE5E09005099A9 /* WWColor */,
+				813A09C430BE6046005099A9 /* WWColor */,
+				813A09C730BE6154005099A9 /* WWColor */,
 			);
 			productName = Example;
 			productReference = 812A74A1307F5FC800287876 /* Example.app */;
@@ -116,7 +119,7 @@
 			mainGroup = 812A7498307F5FC800287876;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				813A09C030BE5E09005099A9 /* XCRemoteSwiftPackageReference "WWColor" */,
+				813A09C630BE6154005099A9 /* XCRemoteSwiftPackageReference "WWColor" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 812A74A2307F5FC800287876 /* Products */;
@@ -364,12 +367,12 @@
 /* End XCConfigurationList section */
 
 /* Begin XCRemoteSwiftPackageReference section */
-		813A09C030BE5E09005099A9 /* XCRemoteSwiftPackageReference "WWColor" */ = {
+		813A09C630BE6154005099A9 /* XCRemoteSwiftPackageReference "WWColor" */ = {
 			isa = XCRemoteSwiftPackageReference;
 			repositoryURL = "https://github.com/William-Weng/WWColor";
 			requirement = {
 				kind = upToNextMinorVersion;
-				minimumVersion = 1.0.1;
+				minimumVersion = 1.0.2;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */
@@ -379,9 +382,13 @@
 			isa = XCSwiftPackageProductDependency;
 			productName = WWColor;
 		};
-		813A09C130BE5E09005099A9 /* WWColor */ = {
+		813A09C430BE6046005099A9 /* WWColor */ = {
 			isa = XCSwiftPackageProductDependency;
-			package = 813A09C030BE5E09005099A9 /* XCRemoteSwiftPackageReference "WWColor" */;
+			productName = WWColor;
+		};
+		813A09C730BE6154005099A9 /* WWColor */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 813A09C630BE6154005099A9 /* XCRemoteSwiftPackageReference "WWColor" */;
 			productName = WWColor;
 		};
 		81907A4C30BD638300108A50 /* WWColor */ = {

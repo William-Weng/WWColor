@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/William-Weng/WWColor",
       "state" : {
-        "revision" : "a0cbdc9afddc05b977d7a578063b4a30d04008cb",
-        "version" : "1.0.0"
+        "revision" : "f00fb3b6fd495b88111964c2a1a10aa06b196ae5",
+        "version" : "1.0.1"
       }
     }
   ],
